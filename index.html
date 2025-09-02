@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Petal Pixel 7</title>
+  <style>
+    body { margin:0; font-family: Arial, sans-serif; background:#fff; color:#333; }
+    header { background:#0d6efd; color:#fff; padding:15px 30px; display:flex; justify-content:space-between; align-items:center; }
+    header img { height:50px; }
+    nav a { color:#fff; margin:0 15px; text-decoration:none; font-weight:bold; }
+    nav a:hover { text-decoration:underline; }
+
+    .hero { text-align:center; padding:80px 20px; background:#f5f7fa; }
+    .hero h1 { font-size:2.5em; margin-bottom:20px; }
+    .btn { background:#0d6efd; color:#fff; padding:12px 25px; border:none; border-radius:5px; cursor:pointer; font-size:1em; }
+    .btn:hover { background:#0b5ed7; }
+
+    section { padding:60px 20px; text-align:center; }
+    .services, .pricing, .portfolio { display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:20px; }
+
+    .card { background:#fff; border:1px solid #ddd; border-radius:10px; padding:20px; box-shadow:0 4px 8px rgba(0,0,0,0.05); }
+    footer { background:#111; color:#aaa; padding:20px; text-align:center; }
+    footer a { color:#0d6efd; margin:0 10px; }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <img src="logo.png" alt="Petal Pixel 7 Logo">
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#portfolio">Portfolio</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section id="home" class="hero">
+    <h1>Welcome to Petal Pixel 7</h1>
+    <p>We design modern and professional digital solutions for your business.</p>
+    <button class="btn">Get Started</button>
+  </section>
+
+  <!-- About -->
+  <section id="about">
+    <h2>About Us</h2>
+    <p>Petal Pixel 7 is a creative digital agency providing design, marketing, and web solutions for modern businesses.</p>
+  </section>
+
+  <!-- Services -->
+  <section id="services">
+    <h2>Our Services</h2>
+    <div class="services">
+      <div class="card"><h3>Web Design</h3><p>Responsive and modern websites.</p></div>
+      <div class="card"><h3>Branding</h3><p>Unique and creative brand identity.</p></div>
+      <div class="card"><h3>Marketing</h3><p>Boost your business reach effectively.</p></div>
+    </div>
+  </section>
+
+  <!-- Portfolio -->
+  <section id="portfolio">
+    <h2>Portfolio</h2>
+    <div class="portfolio">
+      <div class="card">Project 1</div>
+      <div class="card">Project 2</div>
+      <div class="card">Project 3</div>
+    </div>
+  </section>
+
+  <!-- Pricing -->
+  <section id="pricing">
+    <h2>Pricing Plans</h2>
+    <div class="pricing">
+      <div class="card"><h3>Basic</h3><p>$99</p></div>
+      <div class="card"><h3>Standard</h3><p>$199</p></div>
+      <div class="card"><h3>Premium</h3><p>$299</p></div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section id="testimonials">
+    <h2>What Clients Say</h2>
+    <div class="card"><p>"Amazing work and great support!"</p><strong>- Client A</strong></div>
+    <div class="card"><p>"My brand grew so fast with their help."</p><strong>- Client B</strong></div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <p>Email: info@petalpixel7.com | Phone: +123 456 789</p>
+    <form>
+      <input type="text" placeholder="Your Name" required><br><br>
+      <input type="email" placeholder="Your Email" required><br><br>
+      <textarea placeholder="Message" required></textarea><br><br>
+      <button class="btn">Send</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Petal Pixel 7. All rights reserved.</p>
+    <div>
+      <a href="#">Facebook</a> | <a href="#">Instagram</a> | <a href="#">Twitter</a>
+    </div>
+  </footer>
+
+</body>
+</html>
